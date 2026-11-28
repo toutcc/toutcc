@@ -2,29 +2,29 @@
   <title id="title">toutcc — Desenvolvimento de jogos para web</title>
   <defs>
     <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20 0H0V20" fill="none" stroke="#79dabe" stroke-opacity=".13"/>
+      <path d="M20 0H0V20" fill="none" stroke="#ff525b" stroke-opacity=".13"/>
     </pattern>
     <clipPath id="frame"><rect x="1" y="1" width="958" height="282" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <path fill="#0c1719" d="M0 0h960v284H0z"/>
-    <path fill="#16282a" d="M0 0h960v51H0z"/>
-    <path d="M0 51h960" stroke="#345456"/>
-    <circle cx="29" cy="26" r="5" fill="#7de6b8"/>
-    <circle cx="47" cy="26" r="5" fill="#507972"/>
-    <circle cx="65" cy="26" r="5" fill="#345456"/>
+    <path fill="#100d0e" d="M0 0h960v284H0z"/>
+    <path fill="#211416" d="M0 0h960v51H0z"/>
+    <path d="M0 51h960" stroke="#583238"/>
+    <circle cx="29" cy="26" r="5" fill="#ff525b"/>
+    <circle cx="47" cy="26" r="5" fill="#97404a"/>
+    <circle cx="65" cy="26" r="5" fill="#583238"/>
     <g font-family="ui-monospace, Consolas, monospace">
-      <text x="93" y="32" fill="#bad8d0" font-size="17">~/toutcc</text>
-      <text x="44" y="165" fill="#7de6b8" font-size="73" font-weight="700">&gt;</text>
-      <text x="109" y="165" fill="#edf9f4" font-size="83" font-weight="700">toutcc</text>
-      <path d="M421 158h37v9h-37z" fill="#7de6b8"/>
-      <text x="49" y="221" fill="#addecd" font-size="29">Desenvolvimento de jogos para web</text>
+      <text x="93" y="32" fill="#dfadb1" font-size="17">~/toutcc</text>
+      <text x="44" y="165" fill="#ff525b" font-size="73" font-weight="700">&gt;</text>
+      <text x="109" y="165" fill="#faf1ee" font-size="83" font-weight="700">toutcc</text>
+      <path d="M421 158h37v9h-37z" fill="#ff525b"/>
+      <text x="49" y="221" fill="#ecc4c5" font-size="29">Desenvolvimento de jogos para web</text>
     </g>
     <path fill="url(#grid)" d="M660 52h300v232H660z"/>
-    <g transform="translate(800 164)" fill="none" stroke="#7de6b8" stroke-width="7" stroke-linecap="square">
+    <g transform="translate(800 164)" fill="none" stroke="#ff525b" stroke-width="7" stroke-linecap="square">
       <path d="m-54-29-29 29 29 29m108-58 29 29-29 29"/>
-      <path d="m15-43-30 86" stroke="#bad8d0"/>
+      <path d="m15-43-30 86" stroke="#dfadb1"/>
     </g>
   </g>
-  <rect x="1" y="1" width="958" height="282" rx="14" fill="none" stroke="#345456" stroke-width="2"/>
+  <rect x="1" y="1" width="958" height="282" rx="14" fill="none" stroke="#583238" stroke-width="2"/>
 </svg>
