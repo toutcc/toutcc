@@ -1,16 +1,17 @@
-## Hi there 👋
+![toutcc — Desenvolvimento de jogos para web](./banner.svg)
 
-<!--
-**toutcc/toutcc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvo jogos para navegador, com foco em mecânicas de combate e nas interfaces que ajudam o jogador a entendê-las.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Arcane Roguelike
+Roguelike de cartas para navegador, desenvolvido em **TypeScript** com **Vite**.  
+[Ver repositório →](https://github.com/toutcc/arcane-roguelike)
+
+### Iron Penance
+Jogo de navegador inspirado em soulslikes, desenvolvido em **JavaScript**.  
+[Ver repositório →](https://github.com/toutcc/iron-penance)
+
+---
+
+[Explorar repositórios →](https://github.com/toutcc?tab=repositories)
